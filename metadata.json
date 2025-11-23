@@ -1,0 +1,5 @@
+{
+  "name": "VaxGuide: US Childhood Vaccine Assistant",
+  "description": "A comprehensive, structured guide to US childhood vaccines, utilizing Gemini AI to provide factual, up-to-date medical information, schedules, and legal requirements.",
+  "requestFramePermissions": []
+}
